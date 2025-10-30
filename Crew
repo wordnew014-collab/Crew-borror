@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brainrot Crew</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Orbitron', sans-serif;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-image: radial-gradient(circle at center, #111 0%, #000 80%);
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 1em;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .btn {
+      background-color: #e50914;
+      color: #fff;
+      border: none;
+      padding: 15px 40px;
+      font-size: 1.2em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #ff1f28;
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #ff1f28;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.8em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Quer participar da aventura?</h1>
+  <button class="btn" onclick="window.location.href='https://discord.gg/7gRJuxwP'">Sim</button>
+
+  <footer>© 2025 Brainrot Crew — Caos com estilo 💀</footer>
+
+</body>
+</html>
